@@ -4,11 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>品保處安心食報</title>
+  <meta name="description" content="品保處安心食報：提供食品安全稽查統計、國內外食安新聞、邊境查驗不符合資訊、下架召回公告與食安知識，協助掌握最新食品安全動態。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:title" content="品保處安心食報" />
+  <meta property="og:description" content="品保處安心食報：提供食品安全稽查統計、國內外食安新聞、邊境查驗不符合資訊、下架召回公告與食安知識，協助掌握最新食品安全動態。" />
+  <meta property="og:image" content="https://tempc168567-coder.github.io/QA-Food-Safety-Weekly-Report/chimei-logo.png" />
+  <link rel="icon" type="image/png" href="chimei-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&display=swap" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <div id="pageAnnouncer" class="sr-only" role="status" aria-live="polite"></div>
 
   <div class="shell">
     <!-- 側邊欄導覽 -->
@@ -37,7 +46,7 @@
     <main id="mainContent">
 
     <!-- ===== 首頁 ===== -->
-    <section id="page-home" class="page active">
+    <section id="page-home" class="page active" tabindex="-1">
       <!-- 英雄橫幅 -->
       <div class="hero">
         <div class="hero-overlay">
@@ -92,7 +101,7 @@
     </section>
 
     <!-- ===== 食安新聞 ===== -->
-    <section id="page-news" class="page">
+    <section id="page-news" class="page" tabindex="-1">
       <div class="page-title">食安新聞</div>
 
       <!-- 即時抓取列 -->
@@ -169,7 +178,7 @@
     </section>
 
     <!-- ===== 邊境查驗 ===== -->
-    <section id="page-border" class="page">
+    <section id="page-border" class="page" tabindex="-1">
       <div class="page-title">輸入食品邊境查驗不符合</div>
 
       <!-- 資料來源說明 -->
@@ -210,7 +219,7 @@
     </section>
 
     <!-- ===== 食安知識 ===== -->
-    <section id="page-tips" class="page">
+    <section id="page-tips" class="page" tabindex="-1">
       <div class="page-title">食安知識庫</div>
       <div class="tips-search">
         <input type="text" id="tipsSearch" placeholder="搜尋知識關鍵字…" oninput="filterTips()" />
@@ -220,7 +229,7 @@
     </section>
 
     <!-- ===== 下架召回 ===== -->
-    <section id="page-recall" class="page">
+    <section id="page-recall" class="page" tabindex="-1">
       <div class="page-title">下架 / 召回公告</div>
       <div class="recall-info-bar">
         <span>&#9888; 如您購買以下產品，請勿食用，並可憑購買憑證至原購買地點辦理退換貨。</span>
@@ -263,7 +272,7 @@
     </section>
 
     <!-- ===== 聯絡我們 ===== -->
-    <section id="page-contact" class="page">
+    <section id="page-contact" class="page" tabindex="-1">
       <div class="page-title">聯絡我們</div>
       <div class="contact-wrapper">
         <div class="contact-info">
@@ -293,7 +302,7 @@
     </section>
 
     <!-- ===== 隱私政策 ===== -->
-    <section id="page-privacy" class="page">
+    <section id="page-privacy" class="page" tabindex="-1">
       <div class="page-title">隱私政策</div>
       <div class="recall-source-box legal-box">
         <h3>資料蒐集範圍</h3>
@@ -312,7 +321,7 @@
     </section>
 
     <!-- ===== 無障礙說明 ===== -->
-    <section id="page-accessibility" class="page">
+    <section id="page-accessibility" class="page" tabindex="-1">
       <div class="page-title">網站無障礙說明</div>
       <div class="recall-source-box legal-box">
         <p>品保處安心食報致力於提供所有使用者（含身心障礙者）平等取用網站資訊的環境，本網站參考<strong>網頁無障礙網站設計原則（WCAG 2.1）AA 等級</strong>原則進行建置，包含：</p>
@@ -328,7 +337,7 @@
     </section>
 
     <!-- ===== 網站地圖 ===== -->
-    <section id="page-sitemap" class="page">
+    <section id="page-sitemap" class="page" tabindex="-1">
       <div class="page-title">網站地圖</div>
       <div class="recall-source-box legal-box">
         <ul class="sitemap-list">

@@ -10,6 +10,15 @@ body {
 }
 a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.page:focus { outline: none; }
 
 /* ===== 側邊欄導覽 ===== */
 .shell { display: flex; flex: 1; }
@@ -33,7 +42,7 @@ ul { list-style: none; }
 .sidebar-logo { display: flex; align-items: center; gap: 10px; }
 .logo-icon { height: 44px; width: auto; object-fit: contain; }
 .logo-text { display: flex; flex-direction: column; line-height: 1.15; }
-.logo-text .dept { font-size: .72rem; color: #718096; letter-spacing: .08em; }
+.logo-text .dept { font-size: .72rem; color: #4a5568; letter-spacing: .08em; }
 .logo-text .title { font-size: 1.1rem; font-weight: 700; color: #1a6b3c; letter-spacing: .04em; }
 .sidebar nav ul {
   display: flex;
@@ -44,7 +53,7 @@ ul { list-style: none; }
   display: block;
   padding: 9px 12px;
   border-left: 2px solid transparent;
-  color: #718096;
+  color: #4a5568;
   font-size: .88rem;
   transition: color .2s, border-color .2s;
 }
@@ -56,7 +65,7 @@ ul { list-style: none; }
 .sidebar .header-date {
   margin-top: auto;
   font-size: .74rem;
-  color: #a0aec0;
+  color: #4a5568;
 }
 
 /* ===== Hero（首頁：極簡編輯風） ===== */
@@ -82,7 +91,7 @@ ul { list-style: none; }
   color: #1a202c;
   margin-bottom: 14px;
 }
-#page-home .hero-overlay p { font-size: 1.02rem; color: #718096; opacity: 1; margin-bottom: 28px; max-width: 560px; }
+#page-home .hero-overlay p { font-size: 1.02rem; color: #4a5568; opacity: 1; margin-bottom: 28px; max-width: 560px; }
 .hero-stats {
   display: flex;
   flex-wrap: wrap;
@@ -92,7 +101,7 @@ ul { list-style: none; }
   border-bottom: 1px solid #edf2f7;
 }
 .stat span { display: block; font-size: 2rem; font-weight: 700; color: #1a202c; }
-.stat label { font-size: .85rem; color: #718096; }
+.stat label { font-size: .85rem; color: #4a5568; }
 
 /* ===== Marquee（首頁：細線條） ===== */
 #page-home .marquee-bar {

@@ -48,7 +48,21 @@ function goPage(page) {
   if (el) {
     el.classList.add('active');
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    el.focus({ preventScroll: true });
+    announcePageChange(page, el);
   }
+}
+
+// ===== 無障礙：換頁後通知螢幕報讀器 =====
+function announcePageChange(page, el) {
+  const announcer = document.getElementById('pageAnnouncer');
+  if (!announcer) return;
+  const navLabel = document.querySelector('nav a[data-page="' + page + '"]');
+  const titleEl = el.querySelector('.page-title');
+  const label = (navLabel && navLabel.textContent.trim())
+    || (titleEl && titleEl.textContent.trim())
+    || '首頁';
+  announcer.textContent = `已切換至${label}頁面`;
 }
 
 // ===== 跑馬燈（改為即時資料自動生成，不再使用靜態文字）=====
