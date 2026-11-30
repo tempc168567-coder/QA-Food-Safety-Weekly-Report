@@ -4,14 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>品保處安心食報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&display=swap" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- 頂部導覽 -->
-  <header>
-    <div class="header-inner">
-      <div class="logo-area">
+  <div class="shell">
+    <!-- 側邊欄導覽 -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
         <img class="logo-icon" src="chimei-logo.png" alt="奇美食品" />
         <div class="logo-text">
           <span class="dept">品保處</span>
@@ -29,11 +31,10 @@
         </ul>
       </nav>
       <div class="header-date" id="headerDate"></div>
-    </div>
-  </header>
+    </aside>
 
-  <!-- 主要內容容器 -->
-  <main id="mainContent">
+    <!-- 主要內容容器 -->
+    <main id="mainContent">
 
     <!-- ===== 首頁 ===== -->
     <section id="page-home" class="page active">
@@ -342,6 +343,7 @@
     </section>
 
   </main>
+  </div>
 
   <!-- 頁尾 -->
   <footer>
