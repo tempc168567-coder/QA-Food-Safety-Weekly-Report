@@ -1,2 +1,5 @@
 # 憑證 / 機密
 token.txt
+.env
+.env.*
+!.env.example
