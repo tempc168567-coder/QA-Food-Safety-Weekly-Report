@@ -234,6 +234,14 @@ const BORDER_CAT_COLORS = {
   '真菌毒素': '#ad1457', '保水劑': '#00695c', '食品添加物': '#7b1fa2', '防腐劑/抗氧化劑': '#5e35b1',
 };
 const BORDER_DATA = [
+  { month:12, date:"2026-12-01", country:"紐西蘭", item:"鮮草莓", category:"農藥殘留", violation:"檢出殘留農藥Fenhexamid 0.03 ppm", standard:"依據「農藥殘留容許量標準」，Fenhexamid於草莓為不得檢出，應低於檢測方法之定量極限0.01 ppm，不符合食品安全衛生管理法第15條第1項第5款規定" },
+  { month:12, date:"2026-12-01", country:"泰國", item:"叻沙醬", category:"防腐劑", violation:"檢出防腐劑苯甲酸1.1 g/kg", standard:"依據「食品添加物使用範圍及限量暨規格標準」，其他調味醬防腐劑用量以Benzoic Acid計為1.0 g/kg以下，不符合食品安全衛生管理法第18條第1項規定" },
+  { month:12, date:"2026-12-01", country:"越南", item:"西芹", category:"農藥殘留", violation:"檢出殘留農藥待克利0.05 ppm", standard:"依據「農藥殘留容許量標準」，待克利以其他*0.01 ppm為法規容許值，不符合食品安全衛生管理法第15條第1項第5款規定" },
+  { month:12, date:"2026-12-01", country:"日本", item:"咖哩粉", category:"農藥殘留", violation:"檢出殘留農藥磷化氫0.008 ppm", standard:"依據「農藥殘留容許量標準」，磷化氫於辣椒(果菜類)為不得檢出，應低於檢測方法之定量極限0.005 ppm，不符合食品安全衛生管理法第15條第1項第5款規定" },
+  { month:12, date:"2026-12-01", country:"義大利", item:"白鯷魚-醋漬", category:"防腐劑", violation:"檢出防腐劑己二烯酸0.17 g/kg", standard:"依據「食品添加物使用範圍及限量暨規格標準」，案內產品非表列准用之食品範圍，不符合食品安全衛生管理法第18條第1項規定" },
+  { month:12, date:"2026-12-01", country:"美國", item:"口含片", category:"甜味劑", violation:"檢出甜菊醣苷0.014 %", standard:"依據「食品添加物使用範圍及限量暨規格標準」，案內產品非表列准用之食品範圍，不符合食品安全衛生管理法第18條第1項規定" },
+  { month:12, date:"2026-12-01", country:"秘魯", item:"黑藜麥", category:"重金屬", violation:"檢出鎘0.2 mg/kg", standard:"依據「食品中污染物質及毒素衛生標準」，鎘於其他穀類限量為0.1 mg/kg，不符合食品安全衛生管理法第17條規定" },
+  { month:12, date:"2026-12-01", country:"越南", item:"綠茶", category:"農藥殘留", violation:"檢出殘留農藥菲克利0.25 ppm", standard:"依據「農藥殘留容許量標準」菲克利以其他*0.05 ppm為法規容許，不符合食品安全衛生管理法第15條第1項第5款規定" },
   { month:11, date:"2026-11-24", country:"印尼", item:"香蕉酥炸粉", category:"甜味劑", violation:"檢出甜味劑甜菊醣苷0.31 g/kg", standard:"依據「食品添加物使用範圍及限量暨規格標準」，案內產品非表列准用之食品範圍，不符合食品安全衛生管理法第18條第1項規定" },
   { month:11, date:"2026-11-24", country:"印尼", item:"蒜味脆片", category:"甜味劑", violation:"檢出糖精0.41 g/kg", standard:"依據「食品添加物使用範圍及限量暨規格標準」，案內產品非糖精或糖精鈉鹽表列准用之食品範圍，不符合食品安全衛生管理法第18條第1項規定" },
   { month:11, date:"2026-11-24", country:"越南", item:"鮮榴槤", category:"農藥殘留", violation:"檢出殘留農藥達特南0.02 ppm", standard:"依據「農藥殘留容許量標準」，達特南於榴槤為不得檢出，應低於檢測方法之定量極限0.01 ppm，不符合食品安全衛生管理法第15條第1項第5款規定" },
