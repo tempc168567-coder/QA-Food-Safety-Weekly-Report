@@ -4,7 +4,6 @@
 
 `D:\Claude_Agent\AI_Agent\跨裝置開發指南_Dev_Setup.md`
 
-（根目錄 `D:\Claude_Agent\跨裝置開發指南_Dev_Setup.md` 為正本的同步複本，內容相同。）
 
 目前正本最後更新：2026-11-26。本檔案不會隨正本更新，只作為提醒連結——若 CLAUDE.md 或其他文件引用了本機這份檔案，請改指向上方路徑。
 
